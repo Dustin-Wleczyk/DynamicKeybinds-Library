@@ -1,3 +1,24 @@
+# DynamicKeybinds for NeoForge 26.3
+
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/MoonlitJolteon/DynamicKeybinds-Library) · [Pinned source and original notices](https://github.com/MoonlitJolteon/DynamicKeybinds-Library/tree/0a05ad81f33d4167f5edac9720ec8db934270708)
+
+Please do not open pull requests here. Send proposed upstream changes to the original project under its contribution rules. Report problems specific to this port in this fork’s issue tracker when enabled.
+
+## Build and install
+
+From a local checkout of the neoforge-26.3 branch, use a Java 25 JDK and the wrapper in port/. The first build downloads ordinary Gradle and NeoForge dependencies.
+
+```sh
+cd port
+./gradlew :neoforge:jar
+```
+
+In PowerShell, run `cd port` followed by `.\gradlew.bat :neoforge:jar`. The gameplay mod JAR is under `port/neoforge/build/libs/`. DynamicKeybinds has no additional required mods in its NeoForge loader descriptor. Hex Keys is an optional consumer for Noetic Bookshelf key bindings.
+
+The source checkout retains the original license files and credits. The gameplay JAR includes its project notice. [Port build notes](port/README.md) · [Build provenance](port/PORT-SOURCE.json)
+
+## Original upstream documentation
+
 # DynamicKeybinds
 
 A multi-platform Minecraft 1.20.1 mod (Fabric + Forge/NeoForge) that allows other mods to create keybinds at runtime after the game fully loads.

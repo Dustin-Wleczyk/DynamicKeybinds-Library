@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/MoonlitJolteon/DynamicKeybinds-Library.git",
+  "upstream_pin": "0a05ad81f33d4167f5edac9720ec8db934270708",
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_sha256": "a76b5fdfee74245d0d2985f42ae6c73f04984726092cc297638e003cdccfbc0f",
+  "reference_rc3_jar": "dynamickeybinds-neoforge-0.1.2.1+26.3.1.dev.sha256-a76b5fdfee74.jar",
+  "upstream_original_notice_files": {},
+  "ported_build_root": "port",
+  "preserved_staging_readme": "9a77c9fe6fb11b265ba8ca3a3d8af846d4cec3bb9dc1b2823db1698ba1f30308"
+}

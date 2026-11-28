@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[12,)"
+license = "MIT"
+[[mods]]
+modId = "dynamickeybinds"
+version = "0.1.2.1+26.3.1"
+displayName = "DynamicKeybinds"
+authors = "Moonlit Productions"
+description = "Runtime per-player keybinding registration, synchronization and persistence."
+[[dependencies.dynamickeybinds]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0.98]"
+ordering = "NONE"
+side = "BOTH"
+[[dependencies.dynamickeybinds]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3]"
+ordering = "NONE"
+side = "BOTH"
+[[mixins]]
+config = "dynamickeybinds-common.mixins.json"
