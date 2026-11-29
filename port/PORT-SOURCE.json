@@ -6,6 +6,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_sha256": "a76b5fdfee74245d0d2985f42ae6c73f04984726092cc297638e003cdccfbc0f",
   "reference_rc3_jar": "dynamickeybinds-neoforge-0.1.2.1+26.3.1.dev.sha256-a76b5fdfee74.jar",
   "upstream_original_notice_files": {},
